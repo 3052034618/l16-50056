@@ -1,0 +1,17 @@
+{
+  "name": "oa-attendance-system",
+  "version": "1.0.0",
+  "description": "OA请假/考勤系统",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "init-db": "node scripts/initDb.js",
+    "seed": "node scripts/seedData.js",
+    "test": "node scripts/testFlow.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "dayjs": "^1.11.10",
+    "body-parser": "^1.20.2"
+  }
+}
